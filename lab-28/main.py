@@ -54,6 +54,7 @@ tasks = ["стоимость 3 часа", "когда открыт клуб", "�
 log = [run_agent(task) for task in tasks]
 for row in log:
     print(row)
+print("reviewer rejects string:", reviewer("price", "600"))
 for hours in [-1, 0, 1, 8, 9, None]:
     print("price", hours, "->", run_agent(f"стоимость {hours} часов"))
 with open("agent_log.json", "w", encoding="utf-8") as file:
