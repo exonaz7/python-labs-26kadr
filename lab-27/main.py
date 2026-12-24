@@ -6,7 +6,6 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 with open("knowledge.json", encoding="utf-8") as file:
     docs = json.load(file)
-docs.append({"id": "K7", "text": "Для турнира нужна регистрация за 24 часа."})
 vec = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5))
 index = vec.fit_transform([doc["text"] for doc in docs])
 print("Документов:", len(docs), "форма:", index.shape)
