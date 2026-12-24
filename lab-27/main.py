@@ -23,7 +23,8 @@ def answer(question, threshold=0.15):
     return f"[{doc['id']}] {doc['text']} (score={score:.2f})"
 
 questions = ["Как забронировать игровое место?", "Как вернуть билет?",
-             "квазипиксель", "Когда нужна регистрация для турнира?"]
+             "квазипиксель", "Когда нужна регистрация для турнира?",
+             "Можно ли заранее закрепить место для игры?"]
 for question in questions:
     print(question, "->", answer(question))
 print("Проверка порогов:")
